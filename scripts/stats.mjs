@@ -55,9 +55,15 @@ const LANGS = {
   Rust: ["#dea584", "rs"], TypeScript: ["#3178c6", "ts", "tsx"], JavaScript: ["#f1e05a", "js", "mjs", "cjs", "jsx"],
   Elixir: ["#9b6bb0", "ex", "exs", "heex"], Nix: ["#7e7eff", "nix"], Python: ["#3572a5", "py"],
   "C++": ["#f34b7d", "cpp", "cc", "hpp", "cxx"], C: ["#888888", "c", "h"], Go: ["#00add8", "go"],
-  SQL: ["#e38c00", "sql"], CSS: ["#663399", "css", "scss"], HTML: ["#e34c26", "html"], Shell: ["#89e051", "sh"],
+  SQL: ["#e38c00", "sql"], CSS: ["#663399", "css", "scss", "sass"], HTML: ["#e34c26", "html"], Shell: ["#89e051", "sh", "bash", "zsh", "fish"],
   Haskell: ["#5e5086", "hs"], Typst: ["#239dad", "typ"], Slint: ["#2379f4", "slint"], Lua: ["#5555cc", "lua"],
   Vue: ["#41b883", "vue"], GLSL: ["#5686a5", "glsl", "vert", "frag"],
+  Dart: ["#00a5a0", "dart"], Ruby: ["#c0392b", "rb"], MATLAB: ["#e16737", "m"], TeX: ["#5f9a3a", "tex", "sty", "bib"],
+  Java: ["#b07219", "java"], Kotlin: ["#a97bff", "kt", "kts"], Swift: ["#f05138", "swift"], "C#": ["#2f9e44", "cs"],
+  PHP: ["#6f7cc0", "php"], Zig: ["#ec915c", "zig"], Svelte: ["#ff3e00", "svelte"], Astro: ["#ff5a03", "astro"],
+  Scala: ["#c22d40", "scala"], R: ["#198ce7", "r"], Julia: ["#a270ba", "jl"], OCaml: ["#ef7a08", "ml", "mli"],
+  "F#": ["#b845fc", "fs", "fsx"], Clojure: ["#db5855", "clj", "cljs"], Erlang: ["#b83998", "erl", "hrl"],
+  Gleam: ["#d977c8", "gleam"], Terraform: ["#844fba", "tf"],
 };
 const byExt = Object.fromEntries(Object.entries(LANGS).flatMap(([l, [, ...e]]) => e.map((x) => [x, l])));
 const IGNORE = /(^|\/)(node_modules|vendor|dist|build|generated)\/|\.min\.|\.generated\./;
