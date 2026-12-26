@@ -1,0 +1,27 @@
+name: Update stats
+
+# Refreshes the public project list. The language chart is refreshed from my
+# computer by scripts/refresh-languages.sh, so no private-repo token lives here.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh latest repos
+        run: node scripts/stats.mjs repos
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || { git commit -m "Update project list" && git push; }
