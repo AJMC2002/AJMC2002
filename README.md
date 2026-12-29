@@ -15,9 +15,9 @@ I'm Adrián. I write Rust, TypeScript and Elixir, and package things for Nix.
 ## Currently working on
 
 <!-- repos:start -->
+- [**claude-desktop-nix**](https://github.com/AJMC2002/claude-desktop-nix): Unofficial Nix flake packaging the official Anthropic Claude Desktop app for Linux.
+- [**chatgpt-nix**](https://github.com/AJMC2002/chatgpt-nix): Unofficial Nix flake packaging the official OpenAI ChatGPT desktop app for Linux and macOS.
 - [**GameDealsBot**](https://github.com/AJMC2002/GameDealsBot): Game Deals, based on Gratis by uro98 [Yu-Jo Tseng]
-- [**opt-methods**](https://github.com/AJMC2002/opt-methods): Optimization methods in Rust
-- [**intermusic**](https://github.com/AJMC2002/intermusic): Website with some music lyrics of songs from around the world. Made using Vue with Typescript.
 <!-- repos:end -->
 
 ## Also worth a look
